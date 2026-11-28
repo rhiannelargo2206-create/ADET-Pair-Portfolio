@@ -1,2 +1,9 @@
 # ADET-Pair-Portfolio
-Collaborative portfolio project demonstrating github branching, merge conflict resolution, and pull requests.
+
+Created by Micaella P. Daguman.
+
+This repository contains our collaborative HTML portfolio project.
+
+## Collaborators
+- Rhianne Joy A. Largo
+- Micaella P. Daguman
