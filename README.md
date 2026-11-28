@@ -1,8 +1,8 @@
 # ADET-Pair-Portfolio
 
-Created by Largo.
+Created by Rhianne Joy A. Largo and Micaella P. Daguman.
 
-This repository contains our collaborative HTML portfolio project. 
+This repository contains our collaborative HTML portfolio project.
 
 ## Collaborators
 - Rhianne Joy A. Largo
