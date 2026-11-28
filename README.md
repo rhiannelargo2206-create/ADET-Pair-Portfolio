@@ -1,6 +1,6 @@
 # ADET-Pair-Portfolio
 
-Created by Micaella P. Daguman.
+Created by Rhianne Joy A. Largo and Micaella P. Daguman.
 
 This repository contains our collaborative HTML portfolio project.
 
